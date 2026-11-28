@@ -12,7 +12,7 @@
 
   <!-- Quick Links & Social Extensions -->
   <p align="center">
-    <a href="https://junaed.vercel.app/" target="_blank">
+    <a href="https://abrarjunaed.tech/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-Live_Site-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b27" alt="Portfolio" />
     </a>
     <a href="mailto:abrarjunaed22@gmail.com">
