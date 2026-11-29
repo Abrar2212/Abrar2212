@@ -163,14 +163,15 @@ principles:
     </td>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://github.com/Abrar2212/LearnMatrix">LearnMatrix</a></h3>
-      <p><b>Gamified Full-Stack Learning &amp; Online Judge Platform</b></p>
+      <p><b>Online Judge &amp; 1v1 Code Battle Platform</b></p>
       <p>
-        Enterprise-grade interactive learning ecosystem featuring structured courses, quizzes, an embedded <b>Monaco code editor</b>, and full gamification (XP, coins, badges, peer challenges, and live leaderboards) backed by JWT &amp; Google OAuth2 authentication.
+        Coding practice platform with an embedded <b>Monaco editor</b> and <b>Judge0</b> code execution, timed <b>1v1 code battles</b> scored on a live points leaderboard, real-time chat and notifications over <b>WebSockets</b>, a community forum, and contributor-submitted problems reviewed in an admin dashboard. JWT &amp; Google OAuth2 sign-in.
       </p>
       <p>
+        <a href="https://learnmatrix-web.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-2ac3de?style=flat-square&logo=render&logoColor=white&labelColor=1a1b27" alt="Live Demo" /></a>
         <a href="https://github.com/Abrar2212/LearnMatrix"><img src="https://img.shields.io/badge/Source_Code-7aa2f7?style=flat-square&logo=github&logoColor=white&labelColor=1a1b27" alt="Source" /></a>
       </p>
-      <p><code>Spring Boot 3</code> · <code>Java 21</code> · <code>React</code> · <code>TypeScript</code> · <code>MySQL</code> · <code>OAuth2</code></p>
+      <p><code>Spring Boot 3</code> · <code>Java 21</code> · <code>React</code> · <code>TypeScript</code> · <code>MySQL</code> · <code>WebSocket</code></p>
     </td>
   </tr>
   <tr>
